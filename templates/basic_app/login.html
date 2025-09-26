@@ -1,0 +1,18 @@
+{% extends 'basic_app/base.html' %}
+{% block body_block %}
+
+    <div class="container">
+        <h1 class="display-1"> Please Login! </h1>
+        <form action="" method="post">
+            {% csrf_token %}
+            <label for="username" class=""> Username: </label>
+            <input type="text" name="username" placeholder="Enter username: ">
+
+            <label for="password" class=""> Password: </label>
+            <input type="password" name="password" placeholder="Enter password: ">
+
+            <input type="submit" name="" value="Login">
+        </form>
+    </div>
+
+{% endblock %}
